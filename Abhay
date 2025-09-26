@@ -1,0 +1,27 @@
+# Create project folder
+mkdir task_manager
+cd task_manager
+
+# Create main app file
+touch app.py
+
+# Create templates and static folders
+mkdir templates static
+
+# Create HTML templates
+touch templates/base.html templates/index.html templates/add_task.html
+
+# Create CSS file
+touch static/style.css
+
+# Create empty SQLite database
+touch tasks.db
+
+# Initialize Git repository
+git init
+git add .
+git commit -m "Initial commit: project structure for Task Manager"
+
+
+
+
